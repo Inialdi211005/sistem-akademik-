@@ -1,0 +1,18 @@
+:root { --primary: #2c3e50; --secondary: #3498db; --danger: #e74c3c; --warning: #f39c12; --light: #f4f7f6; }
+body { font-family: 'Segoe UI', sans-serif; background: var(--light); margin: 0; }
+.container { width: 95%; max-width: 1200px; margin: 20px auto; }
+header { background: var(--primary); color: white; padding: 20px; text-align: center; border-radius: 10px; margin-bottom: 20px; }
+.row { display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; }
+.col { flex: 1; min-width: 45%; }
+.card { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); margin-bottom: 20px; }
+h2 { color: var(--primary); border-bottom: 2px solid var(--secondary); padding-bottom: 10px; }
+input, select { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ddd; border-radius: 6px; box-sizing: border-box; }
+button { width: 100%; padding: 10px; border: none; border-radius: 6px; color: white; font-weight: bold; cursor: pointer; margin-top: 10px; }
+.btn-mhs { background: var(--secondary); }
+.btn-mk { background: var(--primary); }
+.styled-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+.styled-table th { background: #f8f9fa; padding: 12px; text-align: left; border-bottom: 2px solid #dee2e6; }
+.styled-table td { padding: 12px; border-bottom: 1px solid #eee; }
+.btn-sm { padding: 5px 10px; text-decoration: none; border-radius: 4px; color: white; font-size: 12px; }
+.bg-edit { background: var(--warning); }
+.bg-hapus { background: var(--danger); }
